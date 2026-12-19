@@ -1,5 +1,4 @@
 [
-"https://www.data.jma.go.jp/developer/xml/data/20261118174030_0_VXSE51_010000.xml",
 "https://www.data.jma.go.jp/developer/xml/data/20261118174352_0_VXSE53_010000.xml",
 "https://www.data.jma.go.jp/developer/xml/data/20261118174735_0_VXSE53_010000.xml",
 "https://www.data.jma.go.jp/developer/xml/data/20261118174935_0_VXSE53_010000.xml",
@@ -298,5 +297,6 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261219031555_0_VXSE53_010000.xml",
 "https://www.data.jma.go.jp/developer/xml/data/20261219034616_0_VXSE53_010000.xml",
 "https://www.data.jma.go.jp/developer/xml/data/20261219141606_0_VXSE53_270000.xml",
-"https://www.data.jma.go.jp/developer/xml/data/20261219165339_0_VXSE53_010000.xml"
+"https://www.data.jma.go.jp/developer/xml/data/20261219165339_0_VXSE53_010000.xml",
+"https://www.data.jma.go.jp/developer/xml/data/20261219165119_0_VXSE53_010000.xml"
 ]
